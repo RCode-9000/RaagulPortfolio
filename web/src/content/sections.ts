@@ -55,7 +55,7 @@ export type Section = {
 export const profile = {
   name: "Raagul Sundaralingam",
   tagline: "Software Engineering Consultant @ CapTech | CS & AI Alum @ Ohio State",
-  email: "raagul9803@gmail.com",
+  email: "raagulsundar.dev@gmail.com",
 };
 
 export const projects: Project[] = [
