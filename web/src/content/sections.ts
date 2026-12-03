@@ -88,7 +88,7 @@ export const jobs: Job[] = [
       "Co-built a config-driven PySpark ETL platform on AWS EMR for a top-5 U.S. financial institution. It cut pipeline runtimes from 12+ hours to 20–30 minutes, includes built-in data-governance checks, and was adopted by additional lines of business.",
       "Owned the custom-SQL layer and, as sole owner of historical data copy, built a config-driven migration tool that moved 10 GB–20 TB datasets in a third of the time of the previous 24+ hour methods. Handed it off to the client for future migrations.",
       "Built an LLM app (GPT-4 on Azure, Next.js, FastAPI, Docker) that bulk-converts new-hire résumés into CapTech's Workday format. An LLM-judge eval loop over hundreds of résumés raised accuracy from ~60% to near error-free.",
-      "Built an LLM error-diagnostics feature for CapTech's firm-wide internal deployment platform: a terminal-style UI with GPT-4 explanations and fix suggestions for failed deploys. Helped integrate it into production.",
+      "Built an LLM error-diagnostics feature for CapTech's firm-wide internal deployment platform: a terminal-style Next.js UI with GPT-4 explanations and fix suggestions for failed deploys. Demoed it to the platform team and helped integrate it into production.",
       "Built an agentic certification-study app (Next.js, FastAPI, Ollama): a ReAct-loop agent with custom MCP-style tools that researches documentation, models what the learner knows, and generates study guides, flashcards, and practice exams.",
     ],
   },
