@@ -85,6 +85,8 @@ export const jobs: Job[] = [
     date: "Jul 2025 – Present",
     current: true,
     bullets: [
+      "Built an agentic data-lineage Claude Code skill for a legacy credit-card migration. It clones enterprise GitHub repos, traces how attributes are produced, consumed, transformed, and aliased, and reports producers, consumers, and systems of record.",
+      "Added Slack and data-platform MCP lookups to confirm decommissioned or renamed attributes. My team and the client's platform teams now rely on the skill instead of slow, manual lineage research.",
       "Co-built a config-driven PySpark ETL platform on AWS EMR for a top-5 U.S. financial institution. It cut pipeline runtimes from 12+ hours to 20–30 minutes, includes built-in data-governance checks, and was adopted by additional lines of business.",
       "Owned the custom-SQL layer and, as sole owner of historical data copy, built a config-driven migration tool that moved 10 GB–20 TB datasets in a third of the time of the previous 24+ hour methods. Handed it off to the client for future migrations.",
       "Built an LLM app (GPT-4 on Azure, Next.js, FastAPI, Docker) that bulk-converts new-hire résumés into CapTech's Workday format. An LLM-judge eval loop over hundreds of résumés raised accuracy from ~60% to near error-free.",
